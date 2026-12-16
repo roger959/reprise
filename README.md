@@ -4,7 +4,7 @@ Une boutique fictive en HTML, CSS et JavaScript, à ouvrir directement avec `ind
 
 ## Persona et intention
 
-**Roger, 24 ans**, travaille en ville et partage son temps entre bureau, transports et sorties. Elle aimerait remplacer progressivement quelques objets jetables, sans transformer tout son quotidien ni être culpabilisée. Elle recherche des objets pratiques, agréables à regarder, faciles à choisir sur mobile et dont le prix est clair.
+**Roger, 20 ans**, travaille en ville et partage son temps entre bureau, transports et sorties. Elle aimerait remplacer progressivement quelques objets jetables, sans transformer tout son quotidien ni être culpabilisée. Elle recherche des objets pratiques, agréables à regarder, faciles à choisir sur mobile et dont le prix est clair.
 
 La boutique répond à ces besoins par une navigation par moments de vie, des descriptions courtes, des prix visibles et un ton encourageant. Ce persona est une hypothèse de conception développée par le Y et par le R, pas le résultat d'une étude utilisateur.
 
