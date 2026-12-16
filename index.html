@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ec">
+  <meta name="description" content="Reprise imagine des objets réutilisables, pratiques et beaux, pour accompagner les petits gestes du quotidien.">
+  <title>Reprise — Les bons réflexes, en mieux.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="icon-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="brand-mark" viewBox="0 0 48 48">
+      <path d="M25 5C14 5 7 11 7 22c10 0 17-6 18-17ZM23 43c11 0 18-6 18-17-10 0-17 6-18 17Z" fill="currentColor"/>
+      <path d="M8 28c2 6 6 9 12 11M40 20c-2-6-6-9-12-11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="announcement">Pour les petits gestes qui font du bien <svg class="brand-mark" aria-hidden="true"><use href="#brand-mark"></use></svg> Bienvenue chez Reprise</div>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="logo" href="#accueil" aria-label="Reprise, accueil"><svg class="brand-mark" aria-hidden="true"><use href="#brand-mark"></use></svg><span class="logo-word">reprise<span>.</span></span></a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#collections">Les collections</a>
+        <a href="#boutique">La boutique</a>
+        <a href="#histoire">Notre histoire</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-trigger" type="button" aria-label="Ouvrir le panier, 0 article" aria-haspopup="dialog">
+          <svg class="icon"><use href="#icon-bag"></use></svg><span>Panier</span><span class="cart-count" aria-hidden="true">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <section class="hero" id="accueil">
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> MOINS DE JETABLE, PLUS DE PLAISIR</p>
+          <h1>Les bons réflexes,<br><em>en mieux.</em></h1>
+          <p class="hero-description">De jolis objets réutilisables pour accompagner vos journées, encore et encore.</p>
+          <a class="button button-dark" href="#collections">Découvrir la collection <svg class="icon"><use href="#icon-arrow"></use></svg></a>
+          <div class="hero-note"><svg class="brand-mark" aria-hidden="true"><use href="#brand-mark"></use></svg><span>Des objets pensés pour la vraie vie.<br><strong>Et toutes ses petites aventures.</strong></span></div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Gourde réutilisable emportée en pleine nature" fetchpriority="high">
+          <div class="hero-stamp" aria-hidden="true"><span>À EMPORTER</span><b>partout<br>avec vous</b><span>ET POUR LONGTEMPS</span></div>
+          <div class="hero-caption"><span>01 / 04</span><span>LE QUOTIDIEN, AUTREMENT</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom wrap"><span>OBJETS BIEN PENSÉS POUR JOURS BIEN REMPLIS</span><span>FAITES DE LA PLACE AUX BONNES HABITUDES ↓</span></div>
+    </section>
+
+    <div class="values-strip" aria-label="Notre philosophie">
+      <span>À utiliser sans modération</span><svg class="brand-mark" aria-hidden="true"><use href="#brand-mark"></use></svg><span>Des objets qui vous suivent</span><svg class="brand-mark" aria-hidden="true"><use href="#brand-mark"></use></svg><span>Le quotidien en plus joli</span><svg class="brand-mark" aria-hidden="true"><use href="#brand-mark"></use></svg><span>À utiliser sans modération</span>
+    </div>
+
+    <section class="section collections wrap" id="collections">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / À CHAQUE MOMENT SON OBJET</p><h2>La vie est faite<br><em>de petits gestes.</em></h2></div>
+        <p>Un café sur le pouce, un déjeuner au parc, des courses improvisées… Il y a un Reprise pour chaque moment.</p>
+      </div>
+      <div class="collection-grid">
+        <a class="collection-card collection-route" href="#boutique" data-collection="En route">
+          <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&amp;fit=crop&amp;w=750&amp;q=80" alt="" loading="lazy">
+          <div class="collection-overlay"><span>01 — BOIRE &amp; BOUGER</span><div><h3>En route</h3><span class="circle-arrow" aria-hidden="true">↗</span></div></div>
+        </a>
+        <a class="collection-card collection-table" href="#boutique" data-collection="À table">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=750&amp;q=80" alt="" loading="lazy">
+          <div class="collection-overlay"><span>02 — SAVOURER PARTOUT</span><div><h3>À table</h3><span class="circle-arrow" aria-hidden="true">↗</span></div></div>
+        </a>
+        <a class="collection-card collection-daily" href="#boutique" data-collection="Au quotidien">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&amp;fit=crop&amp;w=750&amp;q=80" alt="" loading="lazy">
+          <div class="collection-overlay"><span>03 — FAIRE AVEC MOINS</span><div><h3>Au quotidien</h3><span class="circle-arrow" aria-hidden="true">↗</span></div></div>
+        </a>
+        <a class="collection-card collection-kits" href="#boutique" data-collection="Les kits">
+          <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&amp;fit=crop&amp;w=750&amp;q=80" alt="" loading="lazy">
+          <div class="collection-overlay"><span>04 — MIEUX ENSEMBLE</span><div><h3>Les kits</h3><span class="circle-arrow" aria-hidden="true">↗</span></div></div>
+        </a>
+      </div>
+      <aside class="everyday-note" aria-labelledby="everyday-title">
+        <div class="everyday-intro">
+          <p class="eyebrow">UN PETIT MOT DE NOUS DEUX</p>
+          <h3 id="everyday-title">L’antisèche<br><em>des jours pressés.</em></h3>
+          <p>Une petite idée à glisser dans votre routine. À votre façon, à votre rythme.</p>
+        </div>
+        <div class="everyday-card">
+          <div class="everyday-card-heading"><span>AUJOURD’HUI, ON PENSE À…</span><svg class="brand-mark" aria-hidden="true"><use href="#brand-mark"></use></svg></div>
+          <div class="everyday-options" role="group" aria-label="Choisir un moment de la journée">
+            <button type="button" class="everyday-option" aria-pressed="true" aria-controls="everyday-tip" data-tip="Avant de partir, glissez votre tasse dans votre sac. Votre pause vous suivra où que la journée vous mène.">La pause</button>
+            <button type="button" class="everyday-option" aria-pressed="false" aria-controls="everyday-tip" data-tip="Un reste d’hier dans une boîte, une fourchette dans le sac : et voilà un déjeuner prêt à vous suivre.">Le déjeuner</button>
+            <button type="button" class="everyday-option" aria-pressed="false" aria-controls="everyday-tip" data-tip="Un sac plié près des clés : pratique pour les courses prévues et les détours improvisés.">Les courses</button>
+          </div>
+          <p class="everyday-tip" id="everyday-tip" aria-live="polite">Avant de partir, glissez votre tasse dans votre sac. Votre pause vous suivra où que la journée vous mène.</p>
+          <span class="everyday-signature">Un petit geste, c’est déjà bien.</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section shop-section" id="boutique">
+      <div class="wrap">
+        <h1 class="shop-title">La boutique</h1>
+        <div class="section-heading shop-heading">
+          <div><p class="eyebrow">02 / LES PETITS PRÉFÉRÉS</p><h2>De quoi prendre<br><em>de bonnes habitudes.</em></h2></div>
+          <p>Des indispensables simples, beaux et prêts à vous suivre partout. Photos illustratives, identiques pour chaque coloris.</p>
+        </div>
+        <div class="shop-controls">
+          <div class="filters" role="group" aria-label="Filtrer par collection">
+            <button type="button" class="filter active" data-filter="Tous" aria-pressed="true">Tout voir</button>
+            <button type="button" class="filter" data-filter="En route" aria-pressed="false">En route</button>
+            <button type="button" class="filter" data-filter="À table" aria-pressed="false">À table</button>
+            <button type="button" class="filter" data-filter="Au quotidien" aria-pressed="false">Au quotidien</button>
+            <button type="button" class="filter" data-filter="Les kits" aria-pressed="false">Les kits</button>
+          </div>
+          <label class="search-field" for="recherche"><svg class="icon"><use href="#icon-search"></use></svg><span class="sr-only">Rechercher un produit</span><input id="recherche" type="search" placeholder="Un objet en tête ?"></label>
+        </div>
+        <p class="results-count" aria-live="polite"></p>
+        <div class="product-grid" id="products"></div>
+        <p class="empty-results" hidden>Aucun objet trouvé. Essayez une autre recherche ou une autre collection.</p>
+      </div>
+    </section>
+
+    <section class="story-section" id="histoire">
+      <div class="story-inner wrap">
+        <div class="story-image"><img src="https://images.unsplash.com/photo-1470058869958-2a77ade41c02?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Un moment tranquille autour d’une boisson chaude" loading="lazy"><span class="image-label">LES PETITS RIENS<br>QUI CHANGENT TOUT <svg class="brand-mark" aria-hidden="true"><use href="#brand-mark"></use></svg></span></div>
+        <div class="story-copy">
+          <p class="eyebrow">03 / NOTRE PETITE HISTOIRE</p>
+          <h2>Pas besoin d’être parfait.<br><em>Juste de s’y mettre.</em></h2>
+          <p>Chez Reprise, on croit aux petits gestes qui trouvent naturellement leur place dans nos vies. Pas de grande leçon ici : juste des objets qu’on aime utiliser, et réutiliser.</p>
+          <p>Parce qu’une bonne habitude, c’est encore mieux quand elle nous ressemble.</p>
+          <div class="duo-note">
+            <div class="duo-symbol" aria-hidden="true"><span>01</span><span>02</span></div>
+            <div><strong>Deux regards, une même idée.</strong><p>Reprise est un projet imaginé à deux, pour rendre le quotidien un peu plus simple.</p></div>
+          </div>
+          <span class="story-signature">À demain, et après-demain <svg class="brand-mark" aria-hidden="true"><use href="#brand-mark"></use></svg></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section kit-section wrap">
+      <div class="kit-banner">
+        <div class="kit-copy"><p class="eyebrow">BIEN PENSÉS, MIEUX ENSEMBLE</p><h2>La vie en kit,<br><em>c’est plus simple.</em></h2><p>Pour les déjeuners dehors ou les courses du dimanche, nos petits ensembles ont tout bon.</p><a class="button button-light" href="#boutique" data-collection="Les kits">Découvrir les kits <svg class="icon"><use href="#icon-arrow"></use></svg></a></div>
+        <div class="kit-image"><img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Ingrédients frais prêts pour un repas" loading="lazy"></div>
+        <svg class="brand-mark kit-mark" aria-hidden="true"><use href="#brand-mark"></use></svg>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top"><div><span class="logo footer-logo"><svg class="brand-mark" aria-hidden="true"><use href="#brand-mark"></use></svg><span class="logo-word">reprise<span>.</span></span></span><p>Les bons réflexes, en mieux.<br>Et pour longtemps.</p></div><p>Imaginé à deux, pour les petits gestes<br>de tous les jours.</p></div>
+      <div class="footer-bottom"><span>© 2026 REPRISE</span><span>FAIT AVEC BON SENS ET BONNE HUMEUR <svg class="brand-mark" aria-hidden="true"><use href="#brand-mark"></use></svg></span><a href="#accueil">REMONTER ↑</a></div>
+    </div>
+  </footer>
+
+  <dialog id="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-header"><div><p class="eyebrow">VOTRE SÉLECTION</p><h2 id="cart-title">Votre <em>panier.</em></h2></div><button class="icon-button close-cart" type="button" aria-label="Fermer le panier"><svg class="icon"><use href="#icon-close"></use></svg></button></div>
+    <div id="cart-items"></div>
+    <div class="cart-footer"><div class="cart-total"><span>Total indicatif</span><strong id="cart-total">0,00 €</strong></div><p>La commande en ligne n’est pas disponible.</p><button class="button button-dark close-cart" type="button">Continuer à explorer <svg class="icon"><use href="#icon-arrow"></use></svg></button></div>
+  </dialog>
+  <div class="sr-only" id="cart-status" role="status"></div>
+</body>
+</html>
